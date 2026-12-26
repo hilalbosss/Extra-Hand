@@ -1,0 +1,19 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# PlatformIO / ESP32 build artifacts
+.pio/
+
+# IDE / OS
+.vscode/
+.DS_Store
+
+# Logs & temporary files
+logs/
+*.log
+MUJOCO_LOG.TXT
+*.bak
